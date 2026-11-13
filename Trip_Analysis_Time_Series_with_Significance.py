@@ -1382,6 +1382,7 @@ results_purpose_within_capita.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPu
 results_purpose_between_pct.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_between_years_pct.csv', index=False)
 results_purpose_within_pct.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_within_years_pct.csv', index=False)
 
+combined_df_purpose_no_home.columns = ['Life Cycle Group', 'Trip Purpose', 'Mean Trips Per Capita', 'Survey Year']
 combined_df_purpose_no_home.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose.csv', index=False)
 
 
@@ -1441,6 +1442,7 @@ results_income_within_capita.to_csv('../Outputs/Tables/IncomeGroup_by_TripPurpos
 results_income_between_pct.to_csv('../Outputs/Tables/IncomeGroup_by_TripPurpose_between_years_pct.csv', index=False)
 results_income_within_pct.to_csv('../Outputs/Tables/IncomeGroup_by_TripPurpose_within_years_pct.csv', index=False)
 
+combined_df_income.columns = ['Income Group', 'Trip Purpose', 'Mean Trips Per Capita', 'Survey Year']
 combined_df_income.to_csv('../Outputs/Tables/IncomeGroup_by_TripPurpose.csv', index=False)
 
 #plotting Life cycle group by trip mode
@@ -1499,5 +1501,6 @@ results_mode_within_capita.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripMode_
 results_mode_between_pct.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripMode_between_years_pct.csv', index=False)
 results_mode_within_pct.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripMode_within_years_pct.csv', index=False)
 
+combined_df_lifecycle_mode.columns = ['Life Cycle Group', 'Trip Mode', 'Mean Trips Per Capita', 'Survey Year']
 combined_df_lifecycle_mode.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripMode.csv', index=False)
 
