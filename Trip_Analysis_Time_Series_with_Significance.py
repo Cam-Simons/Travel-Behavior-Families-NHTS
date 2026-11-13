@@ -1372,10 +1372,10 @@ results_purpose_within_pct = results_purpose_within_pct.rename(columns={'mean_1'
 results_purpose_within_capita = results_purpose_within_capita[['group_1', 'group_2', 'WHYTRP1S_labeled', 'year','mean_1', 'mean_2', 'mean_diff', 't_stat','degrees_of_freedom', 'p_value', 'significant','effective_sample_size_1', 'effective_sample_size_2']]
 results_purpose_within_pct = results_purpose_within_pct[['group_1', 'group_2', 'WHYTRP1S_labeled', 'year','pct_1', 'pct_2', 'mean_diff', 't_stat','degrees_of_freedom', 'p_value', 'significant','effective_sample_size_1', 'effective_sample_size_2']]
 
-results_purpose_between_capita.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_between_years_capita.csv', index=False)
-results_purpose_within_capita.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_within_year_capita.csv', index=False)
-results_purpose_between_pct.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_between_years_pct.csv', index=False)
-results_purpose_within_pct.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_within_years_pct.csv', index=False)
+results_purpose_between_capita.columns = ['Life Cycle Group', 'Trip Purpose', 'Year 1', 'Year 2', 'Year 1 Mean', 'Year 2 Mean', 'Difference in Means', 't stat', 'Degrees of Freedom', 'P value', 'Statistical Significance', 'Effective Sample Size Year 1', 'Effective Sample Size Year 2']
+results_purpose_within_capita.columns = ['Life Cycle Group 1', 'Life Cycle Group 2', 'Trip Purpose', 'Year 1', 'Group 1 Mean', 'Group 2 Mean', 'Difference in Means', 't stat', 'Degrees of Freedom', 'P value', 'Statistical Significance', 'Effective Sample Size Group 1', 'Effective Sample Size Group 2']
+results_purpose_between_pct.columns = ['Life Cycle Group', 'Trip Purpose', 'Year 1', 'Year 2', 'Year 1 Percent', 'Year 2 Percent', 'Difference in Percents', 't stat', 'Degrees of Freedom', 'P value', 'Statistical Significance', 'Effective Sample Size Year 1', 'Effective Sample Size Year 2']
+results_purpose_within_pct.columns = ['Life Cycle Group 1', 'Life Cycle Group 2', 'Trip Purpose', 'Year 1', 'Group 1 Percent', 'Group 2 Percent', 'Difference in Percents', 't stat', 'Degrees of Freedom', 'P value', 'Statistical Significance', 'Effective Sample Size Group 1', 'Effective Sample Size Group 2']
 
 results_purpose_between_capita.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_between_years_capita.csv', index=False)
 results_purpose_within_capita.to_csv('../Outputs/Tables/LifeCycleGroup_by_TripPurpose_within_year_capita.csv', index=False)
