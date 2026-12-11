@@ -1,0 +1,161 @@
+Life Cycle Group,Trip Purpose,Mean Trips Per Capita,Survey Year
+"2+ adults, with children",Meals,0.1185672203040704,2022
+"2+ adults, with children",Medical/Dental services,0.029238404479527406,2022
+"2+ adults, with children",Other,0.019884618495255083,2022
+"2+ adults, with children",School/Daycare/Religious,0.17228189283098416,2022
+"2+ adults, with children",Shopping/Errands,0.21052860116933417,2022
+"2+ adults, with children",Social/Recreational,0.19796893469188312,2022
+"2+ adults, with children",Transport someone,0.14480003485333287,2022
+"2+ adults, with children",Work,0.19868236021821095,2022
+"Adults, no children",Meals,0.24099325426431287,2022
+"Adults, no children",Medical/Dental services,0.03694996282264868,2022
+"Adults, no children",Other,0.03409616220072979,2022
+"Adults, no children",School/Daycare/Religious,0.04084553715029755,2022
+"Adults, no children",Shopping/Errands,0.3974228169493832,2022
+"Adults, no children",Social/Recreational,0.2597025489654157,2022
+"Adults, no children",Transport someone,0.06244135485116346,2022
+"Adults, no children",Work,0.41805754815407836,2022
+"Retired adults, no children",Meals,0.19180380393768093,2022
+"Retired adults, no children",Medical/Dental services,0.09330259771154399,2022
+"Retired adults, no children",Other,0.03756668908401703,2022
+"Retired adults, no children",School/Daycare/Religious,0.07005747024270106,2022
+"Retired adults, no children",Shopping/Errands,0.5444362475349284,2022
+"Retired adults, no children",Social/Recreational,0.3151733169361632,2022
+"Retired adults, no children",Transport someone,0.06498150895219665,2022
+"Retired adults, no children",Work,0.1430633042836703,2022
+"Single father, with children",Meals,0.1324385053242696,2022
+"Single father, with children",Medical/Dental services,0.011955359162068075,2022
+"Single father, with children",Other,0.009915134977211568,2022
+"Single father, with children",School/Daycare/Religious,0.1965592507196129,2022
+"Single father, with children",Shopping/Errands,0.2617919781585903,2022
+"Single father, with children",Social/Recreational,0.28359251725391366,2022
+"Single father, with children",Transport someone,0.23777014750864522,2022
+"Single father, with children",Work,0.30319761384299365,2022
+"Single mother, with children",Meals,0.12460873501181778,2022
+"Single mother, with children",Medical/Dental services,0.029985805864565465,2022
+"Single mother, with children",Other,0.015342930472944476,2022
+"Single mother, with children",School/Daycare/Religious,0.14972473741859718,2022
+"Single mother, with children",Shopping/Errands,0.20668944315311596,2022
+"Single mother, with children",Social/Recreational,0.21017436501807846,2022
+"Single mother, with children",Transport someone,0.18714848527640446,2022
+"Single mother, with children",Work,0.17020495248244305,2022
+"2+ adults, with children",Meals,0.20132875927334146,2017
+"2+ adults, with children",Medical/Dental services,0.03675349231389417,2017
+"2+ adults, with children",Other,0.0651585527289284,2017
+"2+ adults, with children",School/Daycare/Religious,0.2456646327745156,2017
+"2+ adults, with children",Shopping/Errands,0.4438821644522953,2017
+"2+ adults, with children",Social/Recreational,0.3269951243230276,2017
+"2+ adults, with children",Transport someone,0.30131618828376,2017
+"2+ adults, with children",Work,0.3730618348992557,2017
+"Adults, no children",Meals,0.32843555600819785,2017
+"Adults, no children",Medical/Dental services,0.05846136515454473,2017
+"Adults, no children",Other,0.0735386262089344,2017
+"Adults, no children",School/Daycare/Religious,0.10169665427503911,2017
+"Adults, no children",Shopping/Errands,0.776798114760281,2017
+"Adults, no children",Social/Recreational,0.42616441660190685,2017
+"Adults, no children",Transport someone,0.12241845500439887,2017
+"Adults, no children",Work,0.7253878647114851,2017
+"Retired adults, no children",Meals,0.3159128525051814,2017
+"Retired adults, no children",Medical/Dental services,0.10928435700419063,2017
+"Retired adults, no children",Other,0.09572275458837093,2017
+"Retired adults, no children",School/Daycare/Religious,0.13931829070113308,2017
+"Retired adults, no children",Shopping/Errands,1.0758817925621516,2017
+"Retired adults, no children",Social/Recreational,0.4664199592863689,2017
+"Retired adults, no children",Transport someone,0.1488744354606882,2017
+"Retired adults, no children",Work,0.14267560635137713,2017
+"Single father, with children",Meals,0.22369709632371965,2017
+"Single father, with children",Medical/Dental services,0.013786746102877131,2017
+"Single father, with children",Other,0.05002450803840607,2017
+"Single father, with children",School/Daycare/Religious,0.34405014122535527,2017
+"Single father, with children",Shopping/Errands,0.4427722331172414,2017
+"Single father, with children",Social/Recreational,0.3712605578354405,2017
+"Single father, with children",Transport someone,0.32420412712528,2017
+"Single father, with children",Work,0.40854593325907407,2017
+"Single mother, with children",Meals,0.2110286626116095,2017
+"Single mother, with children",Medical/Dental services,0.046520369582854965,2017
+"Single mother, with children",Other,0.06370457397319303,2017
+"Single mother, with children",School/Daycare/Religious,0.3714266478058908,2017
+"Single mother, with children",Shopping/Errands,0.5525057218053483,2017
+"Single mother, with children",Social/Recreational,0.32447211481535476,2017
+"Single mother, with children",Transport someone,0.3878507314063687,2017
+"Single mother, with children",Work,0.30605667246011503,2017
+"2+ adults, with children",Meals,0.20445240955340852,2009
+"2+ adults, with children",Medical/Dental services,0.040023302624803365,2009
+"2+ adults, with children",Other,0.10651133493977072,2009
+"2+ adults, with children",School/Daycare/Religious,0.2286744557016159,2009
+"2+ adults, with children",Shopping/Errands,0.4816231668119371,2009
+"2+ adults, with children",Social/Recreational,0.39003924350874436,2009
+"2+ adults, with children",Transport someone,0.261734900059815,2009
+"2+ adults, with children",Work,0.3440847512702517,2009
+"Adults, no children",Meals,0.2895839603840398,2009
+"Adults, no children",Medical/Dental services,0.06798845471638544,2009
+"Adults, no children",Other,0.1820077698393833,2009
+"Adults, no children",School/Daycare/Religious,0.07524600391680805,2009
+"Adults, no children",Shopping/Errands,0.8099691401884956,2009
+"Adults, no children",Social/Recreational,0.42811630000153067,2009
+"Adults, no children",Transport someone,0.12841642265451267,2009
+"Adults, no children",Work,0.7143848629862973,2009
+"Retired adults, no children",Meals,0.30458024241359755,2009
+"Retired adults, no children",Medical/Dental services,0.12823039442941905,2009
+"Retired adults, no children",Other,0.17944348390902695,2009
+"Retired adults, no children",School/Daycare/Religious,0.10318159260525062,2009
+"Retired adults, no children",Shopping/Errands,0.9650709195125459,2009
+"Retired adults, no children",Social/Recreational,0.46305618228419654,2009
+"Retired adults, no children",Transport someone,0.13919316333577772,2009
+"Retired adults, no children",Work,0.14886740846578184,2009
+"Single father, with children",Meals,0.15898080145656998,2009
+"Single father, with children",Medical/Dental services,0.03440269004757205,2009
+"Single father, with children",Other,0.13363821539823964,2009
+"Single father, with children",School/Daycare/Religious,0.2834823354656171,2009
+"Single father, with children",Shopping/Errands,0.5116081536146931,2009
+"Single father, with children",Social/Recreational,0.5282432555369899,2009
+"Single father, with children",Transport someone,0.2314830350743202,2009
+"Single father, with children",Work,0.3546923226291331,2009
+"Single mother, with children",Meals,0.18614789026008682,2009
+"Single mother, with children",Medical/Dental services,0.059031986682459715,2009
+"Single mother, with children",Other,0.11871686354143134,2009
+"Single mother, with children",School/Daycare/Religious,0.3312250914316385,2009
+"Single mother, with children",Shopping/Errands,0.5336150294802426,2009
+"Single mother, with children",Social/Recreational,0.48055043637210554,2009
+"Single mother, with children",Transport someone,0.33997362969189227,2009
+"Single mother, with children",Work,0.27816010191341933,2009
+"2+ adults, with children",Meals,0.2242670365227751,2001
+"2+ adults, with children",Medical/Dental services,0.04173295905469634,2001
+"2+ adults, with children",Other,0.3588817870731585,2001
+"2+ adults, with children",School/Daycare/Religious,0.21589510417043753,2001
+"2+ adults, with children",Shopping/Errands,0.4288206892773412,2001
+"2+ adults, with children",Social/Recreational,0.42847056357463226,2001
+"2+ adults, with children",Transport someone,0.30866455953048927,2001
+"2+ adults, with children",Work,0.3856791197342768,2001
+"Adults, no children",Meals,0.32822090421845607,2001
+"Adults, no children",Medical/Dental services,0.05113322267425433,2001
+"Adults, no children",Other,0.45851185851446147,2001
+"Adults, no children",School/Daycare/Religious,0.08500842704314858,2001
+"Adults, no children",Shopping/Errands,0.5465619025007903,2001
+"Adults, no children",Social/Recreational,0.43239138571063546,2001
+"Adults, no children",Transport someone,0.1261931396271046,2001
+"Adults, no children",Work,0.7504186178487853,2001
+"Retired adults, no children",Meals,0.3343021051386471,2001
+"Retired adults, no children",Medical/Dental services,0.11509447225522433,2001
+"Retired adults, no children",Other,0.567885191976122,2001
+"Retired adults, no children",School/Daycare/Religious,0.10447069795905227,2001
+"Retired adults, no children",Shopping/Errands,0.7393475414964805,2001
+"Retired adults, no children",Social/Recreational,0.48633463020099915,2001
+"Retired adults, no children",Transport someone,0.15893449860705527,2001
+"Retired adults, no children",Work,0.1168144415521596,2001
+"Single father, with children",Meals,0.27461864030415706,2001
+"Single father, with children",Medical/Dental services,0.0179672341589606,2001
+"Single father, with children",Other,0.3646125291608493,2001
+"Single father, with children",School/Daycare/Religious,0.2307166427335462,2001
+"Single father, with children",Shopping/Errands,0.4039396496892359,2001
+"Single father, with children",Social/Recreational,0.5366782591987566,2001
+"Single father, with children",Transport someone,0.31138261206620504,2001
+"Single father, with children",Work,0.46959161475072525,2001
+"Single mother, with children",Meals,0.21191701555320536,2001
+"Single mother, with children",Medical/Dental services,0.05748799374224995,2001
+"Single mother, with children",Other,0.42836112907186863,2001
+"Single mother, with children",School/Daycare/Religious,0.2960857241942808,2001
+"Single mother, with children",Shopping/Errands,0.4670382801850952,2001
+"Single mother, with children",Social/Recreational,0.5113567705946773,2001
+"Single mother, with children",Transport someone,0.3919388117420876,2001
+"Single mother, with children",Work,0.3336892880423584,2001
